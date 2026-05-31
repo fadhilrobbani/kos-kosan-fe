@@ -1,4 +1,5 @@
 import { useStore } from '@tanstack/react-form'
+import type { ReactNode } from 'react'
 
 import { useFieldContext, useFormContext } from '#/hooks/demo.form-context'
 
@@ -10,7 +11,7 @@ import { Slider as ShadcnSlider } from '#/components/ui/slider'
 import { Switch as ShadcnSwitch } from '#/components/ui/switch'
 import { Label } from '#/components/ui/label'
 
-export function SubscribeButton({ label }: { label: string }) {
+export function SubscribeButton({ label }: { label: ReactNode }) {
   const form = useFormContext()
   return (
     <form.Subscribe selector={(state) => state.isSubmitting}>
